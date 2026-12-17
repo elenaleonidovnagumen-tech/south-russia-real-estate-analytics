@@ -1,0 +1,2 @@
+snapshot_date,period_start,period_end,geography,geography_rule,segment,metric,unit,value,sample_n,source_url,source_scope,caveat
+2026-12-17,2026-12-01,2026-12-17,Условный город,Учебная география,Тестовый сегмент,Изменение статуса карточек,карточки,12,100,,synthetic,Не число сделок и не рыночный показатель
