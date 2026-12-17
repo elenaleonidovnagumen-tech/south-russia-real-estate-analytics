@@ -1,12 +1,18 @@
-# south-russia-real-estate-analytics
+# Аналитика новостроек Краснодара, Майкопа и окрестностей
 
-Методики сравнения новостроек Юга: география, сегменты, источники и ограничения.
+Открытая методика для покупателей, риелторов и аналитиков. Она помогает выяснить, **что именно измерено**, прежде чем сравнивать две цифры по рынку.
 
-## Материалы
-- [data/dictionary.md](data/dictionary.md)
-- [examples/market-snapshot.csv](examples/market-snapshot.csv)
-- [research/compare-krasnodar-maykop.md](research/compare-krasnodar-maykop.md)
+- [Сравнить новостройки двух городов по сопоставимым сегментам](research/compare-krasnodar-maykop.md).
+- [Проверка географии на реальных примерах: Яблоновский, Новая Адыгея и Тульский](research/where-city-sample-ends.md).
+- [Словарь показателей и полей](data/dictionary.md) и [учебный CSV](examples/market-snapshot.csv). CSV синтетический: это не рыночная выгрузка. Снятая карточка не равна зарегистрированной сделке, а цена предложения не равна цене сделки.
 
-[Об авторстве](ABOUT.md) · [Источники](SOURCES.md) · [Методика](METHODOLOGY.md) · [Лицензия и исключения](LICENSE.md)
+**Смотреть отчёты:** [аналитика Центра недвижимости Юга](https://centr-yuga.ru/analytics/?utm_source=github&utm_medium=referral&utm_campaign=open_knowledge&utm_content=analytics_reports). Если источник включает пригороды, называйте выборку «город и окрестности» до фильтрации по адресам.
 
-Часть проекта SOUTH REAL ESTATE OPEN KNOWLEDGE. [Официальный ресурс](https://centr-yuga.ru/analytics/).
+## Другие разделы открытой базы
+
+- [Проверки района, маршрута и ЖК перед покупкой](https://github.com/elenaleonidovnagumen-tech/krasnodar-real-estate-guide#readme).
+- [Елена Гумен: прикладные материалы по ИИ для риелторов и агентств](https://github.com/elenaleonidovnagumen-tech/elena-gumen-expert#readme).
+
+Авторство: редакция проекта Елены Гумен. Как цитировать: название исследования, авторство, дата наблюдения и ссылка на использованную версию. Обновлено 17.12.2026.
+
+[Об авторстве](ABOUT.md) · [Источники](SOURCES.md) · [Методика редакции](METHODOLOGY.md) · [CC BY 4.0 и исключения](LICENSE.md)
